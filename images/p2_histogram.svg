@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='svglite' width='576.00pt' height='324.00pt' viewBox='0 0 576.00 324.00'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1NzYuMDB8MC4wMHwzMjQuMDA='>
+    <rect x='0.00' y='0.00' width='576.00' height='324.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1NzYuMDB8MC4wMHwzMjQuMDA=)'>
+<text x='302.40' y='34.75' text-anchor='middle' style='font-size: 14.40px; font-weight: bold; font-family: "Liberation Sans";' textLength='480.46px' lengthAdjust='spacingAndGlyphs'>Distribución de Salario_JC en G19 (Máster/doctorado - Operaciones)</text>
+<text x='302.40' y='305.28' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='292.18px' lengthAdjust='spacingAndGlyphs'>Salario equivalente a jornada completa (euros/mes)</text>
+<text transform='translate(12.96,154.80) rotate(-90)' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='63.14px' lengthAdjust='spacingAndGlyphs'>Frecuencia</text>
+<line x1='127.14' y1='250.56' x2='527.73' y2='250.56' style='stroke-width: 0.75;' />
+<line x1='127.14' y1='250.56' x2='127.14' y2='257.76' style='stroke-width: 0.75;' />
+<line x1='227.29' y1='250.56' x2='227.29' y2='257.76' style='stroke-width: 0.75;' />
+<line x1='327.44' y1='250.56' x2='327.44' y2='257.76' style='stroke-width: 0.75;' />
+<line x1='427.59' y1='250.56' x2='427.59' y2='257.76' style='stroke-width: 0.75;' />
+<line x1='527.73' y1='250.56' x2='527.73' y2='257.76' style='stroke-width: 0.75;' />
+<text x='127.14' y='276.48' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>2000</text>
+<text x='227.29' y='276.48' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='30.11px' lengthAdjust='spacingAndGlyphs'>3000</text>
+<text x='327.44' y='276.48' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='30.46px' lengthAdjust='spacingAndGlyphs'>4000</text>
+<text x='427.59' y='276.48' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='30.00px' lengthAdjust='spacingAndGlyphs'>5000</text>
+<text x='527.73' y='276.48' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='30.15px' lengthAdjust='spacingAndGlyphs'>6000</text>
+<line x1='59.04' y1='243.47' x2='59.04' y2='64.34' style='stroke-width: 0.75;' />
+<line x1='59.04' y1='243.47' x2='51.84' y2='243.47' style='stroke-width: 0.75;' />
+<line x1='59.04' y1='198.69' x2='51.84' y2='198.69' style='stroke-width: 0.75;' />
+<line x1='59.04' y1='153.90' x2='51.84' y2='153.90' style='stroke-width: 0.75;' />
+<line x1='59.04' y1='109.12' x2='51.84' y2='109.12' style='stroke-width: 0.75;' />
+<line x1='59.04' y1='64.34' x2='51.84' y2='64.34' style='stroke-width: 0.75;' />
+<text transform='translate(41.76,243.47) rotate(-90)' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='7.57px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text transform='translate(41.76,198.69) rotate(-90)' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='14.86px' lengthAdjust='spacingAndGlyphs'>50</text>
+<text transform='translate(41.76,153.90) rotate(-90)' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>100</text>
+<text transform='translate(41.76,109.12) rotate(-90)' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='19.74px' lengthAdjust='spacingAndGlyphs'>150</text>
+<text transform='translate(41.76,64.34) rotate(-90)' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='22.45px' lengthAdjust='spacingAndGlyphs'>200</text>
+</g>
+<defs>
+  <clipPath id='cpNTkuMDR8NTQ1Ljc2fDU5LjA0fDI1MC41Ng=='>
+    <rect x='59.04' y='59.04' width='486.72' height='191.52' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNTkuMDR8NTQ1Ljc2fDU5LjA0fDI1MC41Ng==)'>
+<rect x='77.07' y='227.35' width='50.07' height='16.12' style='stroke-width: 0.75; fill: #ADD8E6;' />
+<rect x='127.14' y='128.83' width='50.07' height='114.64' style='stroke-width: 0.75; fill: #ADD8E6;' />
+<rect x='177.21' y='66.13' width='50.07' height='177.33' style='stroke-width: 0.75; fill: #ADD8E6;' />
+<rect x='227.29' y='93.00' width='50.07' height='150.46' style='stroke-width: 0.75; fill: #ADD8E6;' />
+<rect x='277.36' y='182.56' width='50.07' height='60.90' style='stroke-width: 0.75; fill: #ADD8E6;' />
+<rect x='327.44' y='232.72' width='50.07' height='10.75' style='stroke-width: 0.75; fill: #ADD8E6;' />
+<rect x='377.51' y='237.20' width='50.07' height='6.27' style='stroke-width: 0.75; fill: #ADD8E6;' />
+<rect x='427.59' y='243.47' width='50.07' height='0.00' style='stroke-width: 0.75; fill: #ADD8E6;' />
+<rect x='477.66' y='242.57' width='50.07' height='0.90' style='stroke-width: 0.75; fill: #ADD8E6;' />
+</g>
+</svg>
