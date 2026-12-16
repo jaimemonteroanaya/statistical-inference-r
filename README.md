@@ -13,7 +13,7 @@ Two **R** projects from the *Statistical Inference* course: one draws a well-des
 
 **Question:** how do admission grades vary across the 12 schools (*centros*) of Universidad Autónoma de Madrid?
 
-**What the script does** ([`stratified_sampling.R`](01-stratified-sampling/stratified_sampling.R)):
+**What the script does** ([`01_stratified_sampling.R`](src/01_stratified_sampling.R)):
 1. Cleans the data: removes records without grade or school, sorts by school and adds a unique ID (6,834 students remain).
 2. Gives each school a share of the 150-student sample proportional to its size, with at least one student per school so none is left out.
 3. Draws the sample with `strata()` from the `sampling` package (simple random sampling with replacement within each stratum). Rounding plus the one-student minimum gives 151 students in total.
@@ -50,7 +50,7 @@ Two **R** projects from the *Statistical Inference* course: one draws a well-des
 
 **Question:** are three claims about the salaries of group **G19** (employees with a master's or PhD in the Operations department, n = 600) compatible with the data?
 
-**What the script does** ([`confidence_intervals.R`](02-confidence-intervals/confidence_intervals.R)):
+**What the script does** ([`02_confidence_intervals.R`](src/02_confidence_intervals.R)):
 1. Converts every salary to its full-time equivalent (40 h/week), so part-time contracts do not distort the comparison, and flags salaries above €2,500.
 2. Describes the group and compares men (X, n = 313) with women (Y, n = 287).
 3. Builds three 95% confidence intervals: for the mean (`t.test`), for a proportion (Wald method, `DescTools::BinomCI`) and for the difference of means with equal variances (`t.test`).
@@ -71,6 +71,18 @@ Two **R** projects from the *Statistical Inference* course: one draws a well-des
 
 ---
 
+## Project structure
+
+```
+├── data/
+│   ├── uam_acceso_2022_23.csv      admission grades (project 1)
+│   └── empleados_G19.csv           employee salaries (project 2)
+├── src/
+│   ├── 01_stratified_sampling.R
+│   └── 02_confidence_intervals.R
+└── images/                         charts shown above
+```
+
 ## Run it
 
 Requires R and the packages `dplyr`, `sampling`, `ggplot2` and `DescTools`:
@@ -82,14 +94,14 @@ install.packages(c("dplyr", "sampling", "ggplot2", "DescTools"))
 Open the repository folder as the working directory (in RStudio: *Session → Set Working Directory*) and run each script:
 
 ```r
-source("01-stratified-sampling/stratified_sampling.R")
-source("02-confidence-intervals/confidence_intervals.R")
+source("src/01_stratified_sampling.R")
+source("src/02_confidence_intervals.R")
 ```
 
 ## Data
 
-- **Project 1:** `uam_acceso_2022_23.csv` holds the three variables used (school code, school name and admission grade) from the *UAM-Acceso 2022-23* anonymised dataset, published by Universidad Autónoma de Madrid through the [UniversiDATA](https://www.universidata.es/) open data portal.
-- **Project 2:** `empleados_G19.csv` holds the 600 employees of group G19 from a synthetic (simulated, not real) dataset prepared for the course.
+- **Project 1:** `data/uam_acceso_2022_23.csv` holds the three variables used (school code, school name and admission grade) from the *UAM-Acceso 2022-23* anonymised dataset, published by Universidad Autónoma de Madrid through the [UniversiDATA](https://www.universidata.es/) open data portal.
+- **Project 2:** `data/empleados_G19.csv` holds the 600 employees of group G19 from a synthetic (simulated, not real) dataset prepared for the course.
 
 ---
 
